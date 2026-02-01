@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Brew & Bean Café</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Brew <span class="accent">&</span> Bean</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>A glimpse into our cozy atmosphere.</p>
+        </div>
+    </header>
+
+    <!-- Gallery Grid -->
+    <section class="section gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Using repeated images since I currently have limited assets, but mapping to simulate variety or using css object-fit -->
+                <div class="gallery-item fade-in">
+                    <img src="assets/images/hero-bg.png" alt="Cafe Interior Large">
+                    <div class="gallery-overlay">
+                        <p>Cozy Interiors</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in delay-1">
+                    <img src="assets/images/coffee-latte.png" alt="Latte Art">
+                    <div class="gallery-overlay">
+                        <p>Latte Art</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in delay-2">
+                    <img src="assets/images/cold-brew.png" alt="Cold Brew">
+                    <div class="gallery-overlay">
+                        <p>Summer Specials</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="assets/images/cheesecake.png" alt="Desserts">
+                    <div class="gallery-overlay">
+                        <p>Sweet Treats</p>
+                    </div>
+                </div>
+                <!-- Repeating with slight style diffs or same images for structure -->
+                <div class="gallery-item fade-in delay-1">
+                    <img src="assets/images/coffee-latte.png" alt="Latte Art Close up" style="filter: brightness(0.9);">
+                    <div class="gallery-overlay">
+                        <p>Morning Brew</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in delay-2">
+                    <img src="assets/images/hero-bg.png" alt="Cafe Crowd" style="transform: scaleX(-1);">
+                    <!-- Mirroring for variety -->
+                    <div class="gallery-overlay">
+                        <p>Community</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Brew <span class="accent">&</span> Bean</h3>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2024 Brew & Bean Café.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

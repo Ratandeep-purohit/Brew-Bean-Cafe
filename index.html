@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean Café | Fresh Coffee & Cozy Vibes</title>
+    <meta name="description" content="Welcome to Brew & Bean Café. Experience freshly brewed coffee, artisanal snacks, and the coziest vibes in town. Visit us today!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Brew <span class="accent">&</span> Bean</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('assets/images/hero-bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up">Freshly Brewed Coffee.<br> <span class="italic-text">Cozy Vibes.</span></h1>
+            <p class="fade-in-up delay-1">Step into warmth and taste the artistry in every cup.</p>
+            <div class="hero-buttons fade-in-up delay-2">
+                <a href="menu.html" class="btn btn-primary">View Menu</a>
+                <a href="contact.html" class="btn btn-outline">Visit Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="section features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="icon-box">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>Fresh Beans</h3>
+                    <p>Sourced from the best sustainable farms worldwide.</p>
+                </div>
+                <div class="feature-card fade-in delay-1">
+                    <div class="icon-box">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Cozy Seating</h3>
+                    <p>Designed for comfort, conversation, and creativity.</p>
+                </div>
+                <div class="feature-card fade-in delay-2">
+                    <div class="icon-box">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Free Wi-Fi</h3>
+                    <p>Stay connected while you unwind or get work done.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlight Section (About/Welcome) -->
+    <section class="section highlight-section">
+        <div class="container highlight-grid">
+            <div class="highlight-image fade-in-left">
+                <img src="assets/images/coffee-latte.png" alt="Latte Art">
+            </div>
+            <div class="highlight-text fade-in-right">
+                <span class="subheading">Our Philosophy</span>
+                <h2>More Than Just Coffee</h2>
+                <p>At Brew & Bean, we believe coffee is an experience. From the moment the beans are ground to the final pour, every step is crafted with passion. Whether you're here for a quick espresso or a long afternoon with a book, we promise the perfect blend of flavor and atmosphere.</p>
+                <a href="gallery.html" class="btn btn-text">See Our Space <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Preview -->
+    <section class="section bg-cream">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subheading">Favorites</span>
+                <h2>Menu Highlights</h2>
+            </div>
+            <div class="menu-preview-grid">
+                <!-- Item 1 -->
+                <div class="menu-card fade-in">
+                    <div class="menu-img">
+                        <img src="assets/images/coffee-latte.png" alt="Signature Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Signature Latte</h3>
+                        <p class="menu-desc">Espresso with velvety steamed milk and art.</p>
+                        <span class="price">$5.50</span>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-card fade-in delay-1">
+                    <div class="menu-img">
+                        <img src="assets/images/cold-brew.png" alt="Cold Brew">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Nitro Cold Brew</h3>
+                        <p class="menu-desc">Smooth, creamy, and chilled to perfection.</p>
+                        <span class="price">$6.00</span>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-card fade-in delay-2">
+                    <div class="menu-img">
+                        <img src="assets/images/cheesecake.png" alt="NY Cheesecake">
+                    </div>
+                    <div class="menu-info">
+                        <h3>NY Cheesecake</h3>
+                        <p class="menu-desc">Classic styling with berry compote.</p>
+                        <span class="price">$7.50</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-2">
+                <a href="menu.html" class="btn btn-primary">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Brew <span class="accent">&</span> Bean</h3>
+                <p>Your daily dose of happiness in a cup.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Lane, Brew City</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2024 Brew & Bean Café. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
